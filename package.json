@@ -1,8 +1,4 @@
 {
-  "name": "mbti-djbc-production",
-  "private": true,
-  "version": "1.0.0",
-  "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
@@ -13,7 +9,6 @@
     "vite": "latest",
     "react": "latest",
     "react-dom": "latest",
-    "lucide-react": "latest",
     "html2canvas": "latest",
     "jspdf": "latest"
   },
